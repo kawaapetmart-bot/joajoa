@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --joa-primary: #0097b2;        /* 碧藍色 */
+    --joa-dark: #007d94;           /* Hover 懸停色 */
+    --berry-primary: var(--joa-primary);
+    --berry-dark: var(--joa-dark);
+    --bg-cream: #faf7f2;           /* 日系溫暖米白底色 */
+    --text-main: #2c2c2c;          /* 柔和黑 */
+    --text-muted: #666666;        /* 質感灰 */
+    --border-light: #e6e0d8;       /* 細緻淺色邊框 */
+    --accent-blue: #7baec5;        /* 條紋穿搭點綴藍 */
+    --accent-olive: #8fa48b;       /* 印花穿搭點綴綠 */
+  }
+
+  body {
+    font-family: 'Noto Sans TC', 'Playfair Display', sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-main);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom transitions and styles */
+.logo {
+  font-family: 'Playfair Display', serif;
+}
+
+.magazine-row {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+}
+
+.look-card {
+  background: var(--bg-cream);
+}
+
+/* 📷 編輯模式啟動時：相片容器實時變換提示外觀 */
+.admin-mode-on .look-image-placeholder, 
+.admin-mode-on .product-img-box, 
+.admin-mode-on .thumb-slot, 
+.admin-mode-on .main-preview-slot {
+  position: relative !important;
+  cursor: pointer !important;
+  overflow: hidden !important;
+  border: 1px dashed #e27c7c !important;
+}
+
+.admin-mode-on .look-image-placeholder::after,
+.admin-mode-on .product-img-box::after,
+.admin-mode-on .thumb-slot::after,
+.admin-mode-on .main-preview-slot::after {
+  content: "📷 點擊更換圖片" !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  background: rgba(226, 124, 124, 0.9) !important;
+  color: white !important;
+  font-size: 11px !important;
+  text-align: center !important;
+  padding: 4px 0 !important;
+  z-index: 10 !important;
+}
+
+.img-render {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Form Styles */
+input, select, textarea {
+  transition: all 0.2s ease-in-out;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--joa-primary) !important;
+  box-shadow: 0 0 0 2px rgba(0, 151, 178, 0.15) !important;
+}

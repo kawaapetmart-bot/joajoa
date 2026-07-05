@@ -1,0 +1,6 @@
+{
+  "name": "JOA JOA Online Store",
+  "description": "JOA JOA official online boutique store and styling lookbook featuring a Japanese-style cream aesthetic with teal accents, full shopping cart with FPS/PayMe transfer screenshot upload, and an admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
